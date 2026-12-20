@@ -1,0 +1,21 @@
+sudo apt update
+# Optional system-wide upgrade: sudo apt upgrade
+sudo apt install vlc
+sudo apt remove vlc
+# Optional configuration cleanup: sudo apt purge vlc
+dpkg -l
+# Example with a real local .deb file:
+# sudo dpkg -i file.deb
+# sudo dpkg -r packageName
+
+0 8 * * * echo "Good Morning" >> "$HOME/osLabCron.log"
+
+at 5:00 PM
+
+# Run crontab -e and insert the cron expression above (not in the shell).
+crontab -l
+# In the at prompt enter: echo "One-time task" >> "$HOME/osLabAt.log"
+# Press Ctrl+D to save.
+atq
+# atrm JOB_NUMBER
+# Remove the test cron entry using crontab -e.

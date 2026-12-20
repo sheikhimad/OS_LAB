@@ -1,0 +1,16 @@
+sudo groupadd oslabstudents
+sudo useradd -m oslabali
+sudo useradd -m oslabahmad
+sudo passwd oslabali
+sudo passwd oslabahmad
+sudo usermod -aG oslabstudents oslabali
+sudo usermod -aG oslabstudents oslabahmad
+groups oslabali
+groups oslabahmad
+sudo usermod -l oslabali2 oslabali
+sudo groupmod -n oslabcse oslabstudents
+groups oslabali2
+# Cleanup only the accounts and group created above:
+sudo userdel oslabali2
+sudo userdel oslabahmad
+sudo groupdel oslabcse

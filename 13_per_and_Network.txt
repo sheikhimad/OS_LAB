@@ -1,0 +1,9 @@
+free -h
+df -h
+du -sh /home
+top
+# Press q to exit top.
+ping -c 4 google.com
+ip addr
+ip route
+traceroute google.com
