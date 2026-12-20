@@ -1,0 +1,26 @@
+ps
+ps -ef
+ps aux
+ps -u "$USER"
+ps -p $$
+top
+
+sleep 300 &
+processId=$!
+jobs -l
+ps -ef | grep '[s]leep 300'
+kill "$processId"
+wait "$processId"
+ps -p "$processId"
+
+nice -n 10 sleep 300 &
+processId=$!
+ps -o pid,ni,cmd -p "$processId"
+renice 15 -p "$processId"
+kill "$processId"
+wait "$processId"
+
+# top: P sorts CPU, M sorts memory, k sends a signal, q quits.
+# Job control: run sleep 300, press Ctrl+Z, then run jobs, bg, fg.
+# Press Ctrl+C to terminate the foreground test job.
+# Use kill -9 only as a last resort on a verified test PID.
