@@ -1,0 +1,17 @@
+man ls
+pwd
+ls
+cd ~
+cd ..
+cd ~
+mkdir Linux_Practice
+cd Linux_Practice
+touch file1.txt
+echo "Linux Practice" > file1.txt 
+cat file1.txt
+ls -l
+rm file1.txt
+cd ..
+rmdir Linux_Practice
+clear
+ # exit # Closes the Shell
