@@ -1,0 +1,14 @@
+vim sampleFile.txt
+cat sampleFile.txt
+nano sampleFile.txt
+cat sampleFile.txt
+chmod a-w sampleFile.txt
+vim sampleFile.txt
+# Try saving normally; quit with :q! if needed.
+nano sampleFile.txt
+# Try saving normally; exit without saving if needed.
+chmod u+w sampleFile.txt
+
+# Vim: press i to edit, Esc, then :wq to save.
+# Nano: Ctrl+O, Enter, Ctrl+X.
+# Test read-only permissions as a normal user; do not force save.
